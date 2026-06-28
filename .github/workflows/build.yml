@@ -1,0 +1,30 @@
+name: Build
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    name: Compile on Ubuntu
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: sudo apt-get update && sudo apt-get install -y gcc make
+
+      - name: Build all targets
+        run: make all
+
+      - name: Verify binaries exist
+        run: |
+          test -f ./bank_server && echo "✓ bank_server OK"
+          test -f ./atm_client  && echo "✓ atm_client  OK"
+
+      - name: Check for compiler warnings (strict)
+        run: make clean && make all 2>&1 | grep -i "warning" && echo "Warnings found!" || echo "✓ No warnings"

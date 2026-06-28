@@ -1,0 +1,27 @@
+# ── Compiled binaries ───────────────────────────────────────────
+bank_server
+atm_client
+
+# ── Object files ────────────────────────────────────────────────
+*.o
+*.a
+
+# ── Runtime-generated log files ─────────────────────────────────
+transactions.log
+fraud_alerts.log
+server_output.txt
+
+# ── macOS / Linux / Windows system files ────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ── VS Code / IDE ────────────────────────────────────────────────
+.vscode/
+.idea/
+
+# ── Valgrind / debug output ──────────────────────────────────────
+vgcore.*
+core

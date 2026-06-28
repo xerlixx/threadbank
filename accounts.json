@@ -1,0 +1,60 @@
+{
+  "accounts": [
+    {
+      "account_id": "ACC001",
+      "holder_name": "Alice Johnson",
+      "pin": "1111",
+      "role": "customer",
+      "balance": 2500.00,
+      "active": true
+    },
+    {
+      "account_id": "ACC002",
+      "holder_name": "Bob Smith",
+      "pin": "2222",
+      "role": "customer",
+      "balance": 800.00,
+      "active": true
+    },
+    {
+      "account_id": "ACC003",
+      "holder_name": "Carol Davis",
+      "pin": "3333",
+      "role": "customer",
+      "balance": 15000.00,
+      "active": true
+    },
+    {
+      "account_id": "ACC004",
+      "holder_name": "Dave Wilson",
+      "pin": "4444",
+      "role": "customer",
+      "balance": 600.00,
+      "active": true
+    },
+    {
+      "account_id": "TEL001",
+      "holder_name": "Eve Martinez",
+      "pin": "5555",
+      "role": "teller",
+      "balance": 0.00,
+      "active": true
+    },
+    {
+      "account_id": "TEL002",
+      "holder_name": "Frank Lee",
+      "pin": "6666",
+      "role": "teller",
+      "balance": 0.00,
+      "active": true
+    },
+    {
+      "account_id": "ADM001",
+      "holder_name": "Grace Kim",
+      "pin": "9999",
+      "role": "admin",
+      "balance": 0.00,
+      "active": true
+    }
+  ]
+}
